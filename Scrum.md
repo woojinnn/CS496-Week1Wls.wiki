@@ -13,7 +13,7 @@
 ## Todo
 - 공통:  
 - Tab3 openAPI 바꾸기
-- openAPI에서 받아온 결과 RecyclerView로 보여주는 것 완성시키기
+- openAPI에서 받아온 결과 RecyclerView로 보여주기 + click listener 구현하기
 - 우진:  
 - 연락처 삭제
 - 사진 연동
