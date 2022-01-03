@@ -1,4 +1,28 @@
 <details>
+<summary>20220103</summary>
+
+## Done
+- 공통:  
+- merge
+- Tab3 구현중 --> openAPI에서 받아오기 성공(API 바꿀 예정), UI 뼈대 구현
+- 우진:  
+- 메시지 기능 구현
+- 연락처 수정 구현
+- 선우:
+
+## Todo
+- 공통:  
+- Tab3 openAPI 바꾸기
+- openAPI에서 받아온 결과 RecyclerView로 보여주는 것 완성시키기
+- 우진:  
+- 연락처 삭제
+- 사진 연동
+- 프로필 디테일
+- 선우:  
+</details>
+
+
+<details>
 <summary>20211231</summary>
 
 ## Done
